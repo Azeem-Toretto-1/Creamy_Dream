@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creamy Dream | Artisan Luxury Ice Cream</title>
+    <meta name="description" content="Experience the ultimate indulgence with Creamy Dream. Premium, artisan ice cream crafted with pure ingredients.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- 1. Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <iconify-icon icon="mdi:ice-cream" class="logo-icon"></iconify-icon>
+                Creamy Dream
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">Story</a></li>
+                <li><a href="#flavors">Flavors</a></li>
+                <li><a href="#why-us">Craftsmanship</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+            </ul>
+            <a href="#order" class="btn btn-outline nav-cta">Order Now</a>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <iconify-icon icon="mdi:menu"></iconify-icon>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- 2. Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg">
+                <canvas id="hero-canvas" class="hero-canvas"></canvas>
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container hero-content">
+                <div class="badge fade-in-up">Limited Batch Available</div>
+                <h1 class="fade-in-up">Taste the Pure <br> <span class="highlight-gold">Indulgence.</span></h1>
+                <p class="fade-in-up delay-1">Artisan-crafted ice cream made with the world's finest ingredients. A creamy luxury in every single bite.</p>
+                <div class="hero-actions fade-in-up delay-2">
+                    <a href="#flavors" class="btn btn-primary">Taste Luxury <iconify-icon icon="mdi:arrow-right"></iconify-icon></a>
+                    <a href="#about" class="btn btn-text">Our Artisan Story</a>
+                </div>
+            </div>
+            <!-- Marquee -->
+            <div class="marquee-container">
+                <div class="marquee-content">
+                    <span>100% PURE INGREDIENTS</span>
+                    <iconify-icon icon="mdi:star-four-points-outline"></iconify-icon>
+                    <span>ARTISAN CRAFTED</span>
+                    <iconify-icon icon="mdi:star-four-points-outline"></iconify-icon>
+                    <span>NO ARTIFICIAL FLAVORS</span>
+                    <iconify-icon icon="mdi:star-four-points-outline"></iconify-icon>
+                    <span>PREMIUM QUALITY</span>
+                    <iconify-icon icon="mdi:star-four-points-outline"></iconify-icon>
+                    <span>HAND CHURNED</span>
+                    <iconify-icon icon="mdi:star-four-points-outline"></iconify-icon>
+                    <span>100% PURE INGREDIENTS</span>
+                    <iconify-icon icon="mdi:star-four-points-outline"></iconify-icon>
+                    <span>ARTISAN CRAFTED</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Features / Craftsmanship -->
+        <section class="features" id="craftsmanship">
+            <div class="container">
+                <div class="section-header text-center gsap-reveal">
+                    <h2>The Art of Creamy Dream</h2>
+                    <p>Meticulously crafted for the ultimate sensory experience.</p>
+                </div>
+                <div class="grid features-grid">
+                    <div class="feature-card gsap-reveal">
+                        <div class="icon-wrapper">
+                            <iconify-icon icon="mdi:leaf"></iconify-icon>
+                        </div>
+                        <h3>Pure Ingredients</h3>
+                        <p>Sourced from sustainable farms, ensuring unparalleled freshness and robust flavor profiles.</p>
+                    </div>
+                    <div class="feature-card gsap-reveal">
+                        <div class="icon-wrapper">
+                            <iconify-icon icon="mdi:hand-water"></iconify-icon>
+                        </div>
+                        <h3>Hand Churned</h3>
+                        <p>Crafted in small batches using traditional methods for a distinctly dense and creamy texture.</p>
+                    </div>
+                    <div class="feature-card gsap-reveal">
+                        <div class="icon-wrapper">
+                            <iconify-icon icon="mdi:diamond-stone"></iconify-icon>
+                        </div>
+                        <h3>Luxury Flavors</h3>
+                        <p>Curated blends of exotic chocolates, fresh fruits, and premium nuts.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. About / Story -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="grid about-grid">
+                    <div class="about-image gsap-reveal">
+                        <img src="images/about.png" alt="Making artisan ice cream" loading="lazy">
+                        <div class="glass-badge">
+                            <span class="number">10+</span>
+                            <span class="text">Years of<br>Excellence</span>
+                        </div>
+                    </div>
+                    <div class="about-content gsap-reveal">
+                        <h2>Born from a Passion for <span class="highlight-gold">Perfection.</span></h2>
+                        <p>Every scoop of Creamy Dream is a testament to our dedication to the art of dessert. We began with a simple belief: ice cream shouldn't just be sweet; it should be an emotional experience.</p>
+                        <p>By blending old-world techniques with innovative flavor profiles, we've created a luxurious escape in a cone. No shortcuts, no compromises.</p>
+                        <a href="#flavors" class="btn btn-outline mt-2">Explore the Collection</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Product / Flavors Showcase -->
+        <section class="flavors" id="flavors">
+            <div class="container">
+                <div class="section-header text-center gsap-reveal">
+                    <h2>Our Signature Collection</h2>
+                    <p>Indulge in our carefully curated selection of premium flavors.</p>
+                </div>
+                <div class="grid flavors-grid">
+                    <!-- Flavor 1 -->
+                    <div class="flavor-card gsap-reveal">
+                        <div class="flavor-img-wrapper">
+                            <img src="images/vanilla.png" alt="Madagascar Vanilla" loading="lazy">
+                        </div>
+                        <div class="flavor-info">
+                            <h3>Madagascar Velvet</h3>
+                            <p>Rich, creamy base infused with pure Madagascar vanilla beans.</p>
+                            <a href="#" class="flavor-link">Order <iconify-icon icon="mdi:arrow-top-right"></iconify-icon></a>
+                        </div>
+                    </div>
+                    <!-- Flavor 2 -->
+                    <div class="flavor-card gsap-reveal">
+                        <div class="flavor-img-wrapper">
+                            <img src="images/chocolate.png" alt="Dark Chocolate Truffle" loading="lazy">
+                        </div>
+                        <div class="flavor-info">
+                            <h3>Midnight Truffle</h3>
+                            <p>Decadent 70% dark chocolate with chunks of artisan fudge.</p>
+                            <a href="#" class="flavor-link">Order <iconify-icon icon="mdi:arrow-top-right"></iconify-icon></a>
+                        </div>
+                    </div>
+                    <!-- Flavor 3 -->
+                    <div class="flavor-card gsap-reveal">
+                        <div class="flavor-img-wrapper">
+                            <img src="images/strawberry.png" alt="Strawberry Bliss" loading="lazy">
+                        </div>
+                        <div class="flavor-info">
+                            <h3>Strawberry Bliss</h3>
+                            <p>Fresh organic strawberries blended with sweet cream and a hint of mint.</p>
+                            <a href="#" class="flavor-link">Order <iconify-icon icon="mdi:arrow-top-right"></iconify-icon></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Why Choose Us -->
+        <section class="why-us" id="why-us">
+            <div class="container">
+                <div class="grid why-grid">
+                    <div class="why-content gsap-reveal">
+                        <h2>Why Connoisseurs Choose <span class="highlight-gold">Us</span></h2>
+                        <ul class="why-list">
+                            <li>
+                                <iconify-icon icon="mdi:check-circle"></iconify-icon>
+                                <div>
+                                    <h4>Zero Artificial Preservatives</h4>
+                                    <p>We rely on the natural integrity of our ingredients.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <iconify-icon icon="mdi:check-circle"></iconify-icon>
+                                <div>
+                                    <h4>Chef-Curated Recipes</h4>
+                                    <p>Developed by world-class pastry chefs.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <iconify-icon icon="mdi:check-circle"></iconify-icon>
+                                <div>
+                                    <h4>Guaranteed Satisfaction</h4>
+                                    <p>A taste experience that will leave you craving more.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="why-image gsap-reveal">
+                        <img src="images/ingredients.png" alt="Premium Ice Cream Ingredients" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7 & 8. Social Proof & Testimonials -->
+        <section class="reviews" id="reviews">
+            <div class="container">
+                <div class="section-header text-center gsap-reveal">
+                    <h2>Loved by Thousands</h2>
+                    <div class="rating">
+                        <iconify-icon icon="mdi:star"></iconify-icon>
+                        <iconify-icon icon="mdi:star"></iconify-icon>
+                        <iconify-icon icon="mdi:star"></iconify-icon>
+                        <iconify-icon icon="mdi:star"></iconify-icon>
+                        <iconify-icon icon="mdi:star"></iconify-icon>
+                        <span>4.9/5 from 2,000+ Reviews</span>
+                    </div>
+                </div>
+                <div class="grid review-grid">
+                    <div class="review-card gsap-reveal">
+                        <div class="review-stars">
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                        </div>
+                        <p class="review-text">"Absolutely the best ice cream I've ever tasted. The Midnight Truffle is incredibly rich and smooth. A true luxury!"</p>
+                        <div class="reviewer">
+                            <div class="avatar">S</div>
+                            <div>
+                                <h4>Sarah J.</h4>
+                                <span>Verified Buyer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card gsap-reveal">
+                        <div class="review-stars">
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                        </div>
+                        <p class="review-text">"You can taste the quality in every spoonful. It's expensive, but completely worth it for the indulgence."</p>
+                        <div class="reviewer">
+                            <div class="avatar">M</div>
+                            <div>
+                                <h4>Michael R.</h4>
+                                <span>Food Critic</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card gsap-reveal">
+                        <div class="review-stars">
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                            <iconify-icon icon="mdi:star"></iconify-icon>
+                        </div>
+                        <p class="review-text">"The texture is unlike anything else. It's so dense and creamy. Creamy Dream ruined other ice creams for me!"</p>
+                        <div class="reviewer">
+                            <div class="avatar">E</div>
+                            <div>
+                                <h4>Emily W.</h4>
+                                <span>Verified Buyer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. FAQ -->
+        <section class="faq-section" id="faq">
+            <div class="container">
+                <div class="section-header text-center gsap-reveal">
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Everything you need to know about our artisan ice cream.</p>
+                </div>
+                <div class="faq-accordion gsap-reveal">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            What makes Creamy Dream different?
+                            <iconify-icon icon="mdi:chevron-down"></iconify-icon>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We use only the highest quality, natural ingredients sourced from around the world. Our ice cream is hand-churned in small batches to minimize air and maximize creaminess.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Do you ship nationwide?
+                            <iconify-icon icon="mdi:chevron-down"></iconify-icon>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, we ship nationwide using specialized dry ice packaging to ensure your order arrives perfectly frozen and ready to enjoy.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Are there vegan or dairy-free options?
+                            <iconify-icon icon="mdi:chevron-down"></iconify-icon>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutely. We offer a selection of rich, plant-based flavors crafted with coconut and cashew milk that are just as indulgent as our dairy options.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. CTA Banner & 11. Newsletter -->
+        <section class="cta-banner gsap-reveal" id="order">
+            <div class="container">
+                <div class="cta-content glass-panel">
+                    <h2>Craving the Ultimate Indulgence?</h2>
+                    <p>Order today and get 15% off your first luxury pint collection.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-primary">Claim Offer</button>
+                    </form>
+                    <p class="small-text">Limited time offer. Terms and conditions apply.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 12. Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <iconify-icon icon="mdi:ice-cream" class="logo-icon"></iconify-icon>
+                        Creamy Dream
+                    </a>
+                    <p>Artisan ice cream crafted for the connoisseur. Experience luxury in every scoop.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#flavors">Flavors</a></li>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram"><iconify-icon icon="mdi:instagram"></iconify-icon></a>
+                        <a href="#" aria-label="Facebook"><iconify-icon icon="mdi:facebook"></iconify-icon></a>
+                        <a href="#" aria-label="Twitter"><iconify-icon icon="mdi:twitter"></iconify-icon></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Creamy Dream. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
